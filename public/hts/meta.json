@@ -1,12 +1,12 @@
 {
-  "release": "2026HTSRev24",
-  "title": "Revision 24 (2026)",
-  "effective": "12/07/2026",
-  "fetchedAt": "2026-12-08T00:32:55.193Z",
+  "release": "2027HTSBasic",
+  "title": "(2027)",
+  "effective": "12/31/2026",
+  "fetchedAt": "2026-12-31T18:49:46.461Z",
   "source": "USITC Harmonized Tariff Schedule REST API, https://hts.usitc.gov/reststop",
-  "rows": 32190,
-  "ratedLines": 23193,
-  "supportedLines": 20581,
-  "chapter99Lines": 3126,
-  "chapter99Hash": "53ade335423695ef"
+  "rows": 32229,
+  "ratedLines": 23276,
+  "supportedLines": 20660,
+  "chapter99Lines": 2894,
+  "chapter99Hash": "3113615d991afdc3"
 }
